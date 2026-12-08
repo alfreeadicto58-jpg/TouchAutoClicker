@@ -1,4 +1,4 @@
-name: Build Geode Mod
+name: .github/workflows/build.yml.
 
 on:
   workflow_dispatch:
